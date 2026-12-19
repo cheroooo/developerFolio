@@ -10,7 +10,7 @@ import splashAnimation from "./assets/lottie/splashAnimation"; // Rename to your
 const splashScreen = {
   enabled: true, // set false to disable splash screen
   animation: splashAnimation,
-  duration: 1000 // Cover shows for 1 second, then jumps to the landing page
+  duration: 1500 // Cover shows for 1.5 seconds, then jumps to the landing page
 };
 
 // Summary And Greeting Section
